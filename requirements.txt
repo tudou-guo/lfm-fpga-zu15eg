@@ -1,0 +1,8 @@
+# Model packing, golden vector generation & PYNQ inference dependencies
+# For model packing / golden dumping from HuggingFace, install PyTorch + transformers:
+numpy>=1.24.0
+Pillow>=10.0.0
+torch>=2.1.0
+transformers>=4.48.0
+safetensors>=0.4.0
+tokenizers>=0.20.0

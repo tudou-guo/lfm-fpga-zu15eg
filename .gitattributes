@@ -1,0 +1,9 @@
+# Enforce LF line endings across HLS C++, Tcl, XDC, Python, and Markdown
+* text=auto eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.tcl text eol=lf
+*.xdc text eol=lf
+*.py text eol=lf
+*.sh text eol=lf

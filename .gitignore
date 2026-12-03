@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Compiled shared libraries / executables
+*.so
+*.dll
+*.dylib
+*.exe
+*.o
+
+# Large HuggingFace models, golden vectors & packed binary weights
+models/
+02_golden_vectors/
+pynq_deploy/weights/
+pynq_deploy/weights_lfm3/
+pynq_deploy/tokenizer/
+pynq_deploy/*.bit
+pynq_deploy/*.hwh
+pynq_deploy/weight_offsets*.json
+pynq_deploy/post_route_*.rpt
+*.bin
+*.npy
+*.safetensors
+*.pt
+*.pth
+
+# Vitis HLS & Vivado generated projects, IP repos, logs & checkpoints
+.Xil/
+vp/
+hls_ip_repo/
+hls_proj_*/
+logs_archive/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.dcp
+*.xpr
+*.zip
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
